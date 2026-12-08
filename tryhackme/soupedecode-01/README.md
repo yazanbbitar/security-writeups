@@ -37,13 +37,13 @@ Before trying any login, I check what the server gives a stranger. SMB lists its
 
 ## 3. Guest account is enabled
 
-![enum4linux showing guest enabled](03-enum4linux-guest-enabled.png)
+![enum4linux showing guest enabled](03_enum4linux_guest_enabled.png)
 
 `enum4linux` confirms the **Guest account is enabled**. Guest is off by default in modern Windows, so this is a deliberate misconfiguration — and it's the one that unlocks the rest.
 
 ## 4. Logging in as guest
 
-![SMB guest login](04-smb-guest-login.png)
+![SMB guest login](04_smb_guest_login.png)
 
 Guest logs into SMB with no password. Low access on its own, but enough to talk to the domain and ask it questions — which is the next step.
 
